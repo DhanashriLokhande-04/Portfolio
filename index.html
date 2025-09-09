@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio Web Site By AbduDev</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Font Awesome and Boxicons CDN (icons ke liye) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header-section">
+    <nav>
+      <ul>
+        <li class="active"><a href="#" onclick="showSection('hero-section')">Home</a></li>
+        <li><a href="#" onclick="showSection('about-section')">About</a></li>
+        <li><a href="#" onclick="showSection('projects-section')">Projects</a></li>
+        <li><a href="#" onclick="showSection('contact-section')">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="hero-section" class="content-section">
+      <div class="hero-content">
+        <h1>I am Dhanashri Lokhande</h1>
+        <h2>Web Developer</h2>
+        <p>
+          I am <b>Dhanashri Lokhande</b>, a passionate <b>Web Developer</b> with skills in <b>HTML, CSS, JavaScript</b>, and responsive design.<br>
+          I enjoy building <b>clean, user-friendly websites</b> and web apps that deliver great user experiences.
+          <br>Always eager to learn and grow, I focus on writing clean code and creating modern, functional designs.
+        </p>
+        <div class="hero-btns">
+          <a href="#">Hire Me</a>
+          <a href="#">Let's Talk</a>
+        </div>
+
+        <div class="social-icons">
+          <a href="http:www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=kqqwjbr" target="_blank"><i class='bx bxl-instagram'></i></a>
+          <a href="https://www.linkedin.com/in/dhanashri-lokhande-b38917263" target="_blank"><i class='bx bxl-linkedin'></i></a>
+        </div>
+      </div>
+    </section>
+    <section id="about-section" class="content-section" style="display:none;">
+      <h2>About Me</h2>
+      <p>Hello! My name is Dhanashri Lokhande. I am a creative web developer with a passion for coding and design. I love building beautiful and efficient solutions.</p>
+      <ul>
+        <li>HTML, CSS, JavaScript, Responsive Design</li>
+        <li>Friendly, Enthusiastic, Fast Learner</li>
+        <li>Always exploring new technologies</li>
+      </ul>
+    </section>
+    <section id="projects-section" class="content-section" style="display:none;">
+      <h2>Projects</h2>
+      <ul>
+        <li>
+          <b>Personal Portfolio Website</b><br>
+          A responsive personal portfolio to showcase my work (HTML, CSS, JS).
+        </li>
+        <li>
+          <b>To-Do Web App</b><br>
+          Simple and clean To-Do list application (HTML, CSS, JavaScript).
+        </li>
+        <!-- Add your other projects -->
+      </ul>
+    </section>
+    <section id="contact-section" class="content-section" style="display:none;">
+      <h2>Contact Me</h2>
+      <p>
+        Email: your-dhanashrilokhande00@gmail.com <br>
+        LinkedIn: <a href="Dhanashri_Lokhande/" target="_blank">LinkedIn profile</a>
+      </p>
+      <form>
+        <input type="text" placeholder="Dhanashri_Lokhande" required><br>
+        <input type="email" placeholder="dhanashrilokhande00@gmail.com" required><br>
+        <textarea placeholder="Enter your msg" required></textarea><br>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+  
+  <!-- JavaScript for switching sections -->
+  <script>
+    function showSection(sectionId) {
+      // All sections hide
+      document.querySelectorAll('.content-section').forEach(function(sec){
+        sec.style.display = "none";
+      });
+      // Show the selected
+      document.getElementById(sectionId).style.display = "block";
+      
+      // Remove 'active' class from all nav items
+      document.querySelectorAll('nav ul li').forEach(li => li.classList.remove('active'));
+      // Add active class to current nav item
+      const navLinks = document.querySelectorAll('nav ul li a');
+      navLinks.forEach(a => {
+        if(a.getAttribute('onclick') && a.getAttribute('onclick').includes(sectionId)){
+          a.parentElement.classList.add('active');
+        }
+      });
+    }
+  </script>
+</body>
+</html>

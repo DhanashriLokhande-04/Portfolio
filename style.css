@@ -1,0 +1,169 @@
+/* Reset and Body */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: #f1f5f8;
+  color: #222;
+}
+
+/* Header (Navbar) */
+.header-section {
+  background: rgba(22, 22, 22, 0.94);
+  color: #fff;
+  padding: 0;
+  position: sticky;
+  top: 0;
+  z-index: 99;
+}
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+}
+nav ul li {
+  margin: 0;
+}
+nav ul li a {
+  display: block;
+  color: #fff;
+  padding: 18px 26px;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: background 0.3s, color 0.3s;
+  letter-spacing: 1px;
+}
+nav ul li.active a,
+nav ul li a:hover {
+  background: #ff326e;
+  color: #fff;
+  border-radius: 0 0 8px 8px;
+}
+
+/* Main content area */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 16px;
+}
+
+/* Section Styles */
+.content-section {
+  display: block;
+  animation: fadeIn 0.6s;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 32px #0001;
+  padding: 36px 26px 30px 26px;
+  margin-bottom: 32px;
+}
+
+/* Hero Section */
+.hero-content {
+  background: linear-gradient(115deg, #1fa7ffcc 32%, #ed41bccc 100%);
+  color: #fff;
+  padding: 40px 40px 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px #0003;
+  text-align: left;
+}
+.hero-content h1 {
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+.hero-content h2 {
+  color: #fffa;
+  font-size: 1.35rem;
+  margin-bottom: 12px;
+}
+.hero-content p {
+  margin-bottom: 22px;
+  font-size: 1.04rem;
+  color: #f0f0f7;
+}
+
+/* Hero Buttons */
+.hero-btns a {
+  text-decoration: none;
+  background: #fff;
+  color: #ff326e;
+  padding: 9px 28px;
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 8px;
+  margin-right: 12px;
+  box-shadow: 0 2px 16px #0001;
+  transition: background .25s, color .25s;
+}
+.hero-btns a:hover {
+  background: #ff326e;
+  color: #fff;
+}
+
+/* Social Icons */
+
+.social-icons{
+  margin-top:20px;
+}
+
+.social-icons a {
+  color: #0e0d0c;
+  font-size: 1.8rem;
+  margin: 0 6px;
+  transition: color 0.18s;
+  padding-bottom: 0px;
+}
+.social-icons a:hover {
+  color: #222;
+  background: #fff;
+  border-radius: 50%;
+  margin-block: 15px;
+}
+
+/* About/Projects/Contact Sections */
+#about-section ul,
+#projects-section ul {
+  padding-left: 20px;
+}
+#about-section ul li,
+#projects-section ul li {
+  margin-bottom: 7px;
+}
+
+#contact-section form {
+  margin-top: 15px;
+}
+#contact-section input,
+#contact-section textarea {
+  width: 96%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+#contact-section button {
+  padding: 8px 22px;
+  background: #1fa7ff;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  font-size: 1rem;
+}
+#contact-section button:hover {
+  background: #ff326e;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(25px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  main { padding: 12px 4px;}
+  .hero-content { padding: 22px 8px 17px 8px; }
+}
